@@ -1,0 +1,13 @@
+# Vensim generated simulation data
+*.vdf
+*.vdfx
+*.out
+vensim.err
+
+# Temporary and editor files
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+.validation/
